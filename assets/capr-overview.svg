@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="270" viewBox="0 0 1100 270" role="img" aria-labelledby="title description">
+  <title id="title">CAPR: read the trace, steer the path</title>
+  <desc id="description">A denoising trace feeds cache and steer, branch and prune, and a block critic. Successful trajectories support self-distillation.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#172554"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0 0 L8 4 L0 8" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
+    </marker>
+  </defs>
+  <rect width="1100" height="270" rx="20" fill="url(#background)"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="40" y="46" fill="#f8fafc" font-size="24" font-weight="700">Read the trace. Reuse the prefix. Refine the path.</text>
+    <text x="40" y="74" fill="#cbd5e1" font-size="15">Trajectory-aware learning for diffusion language models</text>
+    <g fill="#1e293b" stroke="#475569">
+      <rect x="40" y="108" width="220" height="94" rx="12"/>
+      <rect x="306" y="108" width="220" height="94" rx="12"/>
+      <rect x="572" y="108" width="220" height="94" rx="12"/>
+      <rect x="838" y="108" width="220" height="94" rx="12"/>
+    </g>
+    <g fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow)">
+      <path d="M266 155 H296"/>
+      <path d="M532 155 H562"/>
+      <path d="M798 155 H828"/>
+    </g>
+    <g font-size="18" font-weight="700" text-anchor="middle">
+      <text x="150" y="140" fill="#93c5fd">Denoising trace</text>
+      <text x="416" y="140" fill="#67e8f9">Cache and Steer</text>
+      <text x="682" y="140" fill="#c4b5fd">Branch and Prune</text>
+      <text x="948" y="140" fill="#86efac">Block Critic</text>
+    </g>
+    <g fill="#e2e8f0" font-size="13" text-anchor="middle">
+      <text x="150" y="166">Confidence, entropy, stability</text>
+      <text x="150" y="185">across unmasking steps</text>
+      <text x="416" y="166">Compact path state</text>
+      <text x="416" y="185">and guided commitments</text>
+      <text x="682" y="166">Shared-prefix continuations</text>
+      <text x="682" y="185">with selective computation</text>
+      <text x="948" y="166">Block-level advantages</text>
+      <text x="948" y="185">for policy optimization</text>
+    </g>
+    <text x="550" y="241" fill="#fcd34d" font-size="15" text-anchor="middle">Successful trajectories feed self-distillation</text>
+  </g>
+</svg>
