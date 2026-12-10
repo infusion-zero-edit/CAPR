@@ -177,10 +177,14 @@ to the paper is documented in [docs/reproducibility.md](docs/reproducibility.md)
 
 **Read the Trace, Steer the Path: Trajectory-Aware Reinforcement Learning for
 Diffusion Language Models.**
-
-Public author, venue, and archival citation details will be added to this section
-when the final bibliographic record is available.
-
+```
+@article{khandelwal2026read,
+  title={Read the Trace, Steer the Path: Trajectory-Aware Reinforcement Learning for Diffusion Language Models},
+  author={Khandelwal, Anant and Gupta, Manish},
+  journal={arXiv preprint arXiv:2606.04396},
+  year={2026}
+}
+```
 ## Acknowledgements and license
 
 CAPR builds on [d-TreeRPO](https://github.com/THU-BPM/d-TreeRPO),
