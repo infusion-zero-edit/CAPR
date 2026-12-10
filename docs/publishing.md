@@ -1,4 +1,4 @@
-# Publishing this local code release
+# Publishing code updates
 
 The target repository is:
 
@@ -6,24 +6,25 @@ The target repository is:
 https://github.com/infusion-zero-edit/CAPR
 ```
 
-The owner requested a local code release for a later manual push. Authenticate
-with an account that has write permission to that repository:
+Authenticate with an account that has write permission to that repository:
 
 ```bash
 gh auth login --hostname github.com --web
 ```
 
-From this release directory, inspect the files and commit if no initial commit
-has been made:
+From the repository directory, fetch and inspect the remote before committing
+and publishing changes:
 
 ```bash
 git status
+git fetch origin
+git log --oneline --left-right main...origin/main
 git add .
-git commit -m "Release CAPR research code and documentation" \
+git commit -m "Update CAPR research code and documentation" \
   -m "Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>"
 ```
 
-For the empty target repository, publish the local main branch:
+After integrating any new remote commits, publish the local main branch:
 
 ```bash
 git push -u origin main

@@ -8,7 +8,7 @@
 Cached-Amortized Path Refinement
 
 [![Checkpoints](https://img.shields.io/badge/Hugging%20Face-Checkpoints-FFD21E)](https://huggingface.co/collections/anantk/capr-checkpoints-6a1da89dcff89db09a7400ab)
-[![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
+[![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 [Overview](#overview) | [Paper results](#paper-results) | [Checkpoints](#checkpoints) | [Quick start](#quick-start) | [Training](#training)
 
@@ -189,5 +189,5 @@ CAPR builds on [d-TreeRPO](https://github.com/THU-BPM/d-TreeRPO),
 Hugging Face Transformers, TRL, PEFT, and Accelerate.
 
 Original CAPR contributions and adapter releases are licensed under
-[Apache-2.0](LICENSE). Upstream components and base models retain their own
+[MIT](LICENSE). Upstream components and base models retain their own
 licenses; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

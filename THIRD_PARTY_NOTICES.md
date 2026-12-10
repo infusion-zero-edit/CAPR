@@ -1,6 +1,6 @@
 # Third-party notices
 
-Original CAPR contributions are released under Apache-2.0. This does not
+Original CAPR contributions are released under MIT. This does not
 relicense third-party components or the separately downloaded base models.
 
 ## d-TreeRPO
@@ -37,7 +37,8 @@ SOFTWARE.
 
 - Hugging Face Transformers, TRL, PEFT, Accelerate, and Datasets retain their
   respective upstream licenses and notices. Adapted GRPO trainer code follows
-  the TRL implementation; TRL is Apache-2.0.
+  the TRL implementation; TRL is Apache-2.0. A copy of the upstream
+  [Apache-2.0 license](licenses/Apache-2.0.txt) is included for these components.
 - The dense base model
   [GSAI-ML/LLaDA-8B-Instruct](https://huggingface.co/GSAI-ML/LLaDA-8B-Instruct)
   declares MIT in its model card.
